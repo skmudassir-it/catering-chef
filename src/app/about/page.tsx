@@ -13,9 +13,9 @@ const values = [
 ];
 
 const team = [
-  { name: "Chef Maria Rossi", role: "Founder & Executive Chef", bio: "Trained at Le Cordon Bleu, Chef Maria brings 18 years of fine dining experience to every plate.", image: "/images/about/chef-maria.svg" },
-  { name: "James Chen", role: "Sous Chef", bio: "James specializes in Asian-fusion cuisine and is our go-to for creative, bold flavor combinations.", image: "/images/about/chef-james.svg" },
-  { name: "Olivia Hart", role: "Pastry Chef", bio: "Olivia's desserts are edible art — from delicate French pastries to show-stopping wedding cakes.", image: "/images/about/chef-olivia.svg" },
+  { name: "Chef Maria Rossi", role: "Founder & Executive Chef", bio: "Trained at Le Cordon Bleu, Chef Maria brings 18 years of fine dining experience to every plate.", image: "/images/chef-maria.jpg" },
+  { name: "James Chen", role: "Sous Chef", bio: "James specializes in Asian-fusion cuisine and is our go-to for creative, bold flavor combinations.", image: "/images/chef-james.jpg" },
+  { name: "Olivia Hart", role: "Pastry Chef", bio: "Olivia's desserts are edible art — from delicate French pastries to show-stopping wedding cakes.", image: "/images/chef-olivia.jpg" },
 ];
 
 export default function AboutPage() {
@@ -37,7 +37,7 @@ export default function AboutPage() {
               </p>
             </div>
             <div className="w-full aspect-square bg-muted rounded-xl overflow-hidden flex items-center justify-center">
-              <img src="/images/about/kitchen-team.svg" alt="Our kitchen team" className="w-full h-full object-cover" />
+              <img src="/images/kitchen-team.jpg" alt="Our kitchen team" className="w-full h-full object-cover" />
             </div>
           </div>
         </div>

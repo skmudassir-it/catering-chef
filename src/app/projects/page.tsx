@@ -8,15 +8,15 @@ export const metadata: Metadata = { title: "Gallery" };
 const categories = ["All", "Private Dining", "Event Catering", "Meal Prep", "Holiday Feasts"];
 
 const projects = [
-  { title: "Garden Anniversary Dinner", category: "Private Dining", description: "Six-course tasting menu for a 25th anniversary celebration under the stars.", image: "/images/projects/garden-dinner.svg" },
-  { title: "Corporate Gala Buffet", category: "Event Catering", description: "International buffet for 150 guests at a tech company's annual celebration.", image: "/images/projects/corporate-gala.svg" },
-  { title: "Weekly Keto Meal Prep", category: "Meal Prep", description: "Custom keto meal plans for a fitness-focused family of four.", image: "/images/projects/keto-meals.svg" },
-  { title: "Thanksgiving Feast", category: "Holiday Feasts", description: "Full traditional Thanksgiving dinner for 18 guests with all the trimmings.", image: "/images/projects/thanksgiving.svg" },
-  { title: "Beach Wedding Reception", category: "Event Catering", description: "Coastal-inspired menu for a sunset wedding reception on the shore.", image: "/images/projects/beach-wedding.svg" },
-  { title: "Date Night Dinner", category: "Private Dining", description: "Romantic four-course dinner with champagne and candlelight.", image: "/images/projects/date-night.svg" },
-  { title: "Vegan Weekly Prep", category: "Meal Prep", description: "Plant-based meal prep program for a busy professional couple.", image: "/images/projects/vegan-prep.svg" },
-  { title: "Christmas Eve Dinner", category: "Holiday Feasts", description: "European-inspired Christmas Eve feast for a multi-generational family.", image: "/images/projects/christmas-eve.svg" },
-  { title: "Birthday Brunch Party", category: "Event Catering", description: "Elegant brunch buffet for a 50th birthday celebration.", image: "/images/projects/birthday-brunch.svg" },
+  { title: "Garden Anniversary Dinner", category: "Private Dining", description: "Six-course tasting menu for a 25th anniversary celebration under the stars.", image: "/images/garden-dinner.jpg" },
+  { title: "Corporate Gala Buffet", category: "Event Catering", description: "International buffet for 150 guests at a tech company's annual celebration.", image: "/images/corporate-gala.jpg" },
+  { title: "Weekly Keto Meal Prep", category: "Meal Prep", description: "Custom keto meal plans for a fitness-focused family of four.", image: "/images/keto-meals.jpg" },
+  { title: "Thanksgiving Feast", category: "Holiday Feasts", description: "Full traditional Thanksgiving dinner for 18 guests with all the trimmings.", image: "/images/thanksgiving.jpg" },
+  { title: "Beach Wedding Reception", category: "Event Catering", description: "Coastal-inspired menu for a sunset wedding reception on the shore.", image: "/images/beach-wedding.jpg" },
+  { title: "Date Night Dinner", category: "Private Dining", description: "Romantic four-course dinner with champagne and candlelight.", image: "/images/date-night.jpg" },
+  { title: "Vegan Weekly Prep", category: "Meal Prep", description: "Plant-based meal prep program for a busy professional couple.", image: "/images/vegan-prep.jpg" },
+  { title: "Christmas Eve Dinner", category: "Holiday Feasts", description: "European-inspired Christmas Eve feast for a multi-generational family.", image: "/images/christmas-eve.jpg" },
+  { title: "Birthday Brunch Party", category: "Event Catering", description: "Elegant brunch buffet for a 50th birthday celebration.", image: "/images/birthday-brunch.jpg" },
 ];
 
 export default function ProjectsPage() {

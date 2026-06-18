@@ -5,12 +5,12 @@ import { Card, CardDescription, CardHeader, CardTitle } from "@/components/ui/ca
 export const metadata: Metadata = { title: "Services" };
 
 const services = [
-  { slug: "private-dining", title: "Private Dining", description: "Multi-course gourmet dinners prepared tableside in your home for 2–12 guests.", icon: "🍽️", image: "/images/services/private-dining.svg" },
-  { slug: "weekly-meal-prep", title: "Weekly Meal Prep", description: "Custom weekly menus prepped fresh and delivered — healthy eating made effortless.", icon: "🥗", image: "/images/services/weekly-meal-prep.svg" },
-  { slug: "event-catering", title: "Event Catering", description: "Full-service catering for celebrations, corporate events, and special occasions.", icon: "🎉", image: "/images/services/event-catering.svg" },
-  { slug: "personal-chef", title: "Personal Chef", description: "Ongoing chef service — daily or weekly — tailored to your lifestyle and dietary goals.", icon: "👨‍🍳", image: "/images/services/personal-chef.svg" },
-  { slug: "holiday-feasts", title: "Holiday Feasts", description: "Stress-free holiday meals — we handle everything from appetizers to dessert.", icon: "🦃", image: "/images/services/holiday-feasts.svg" },
-  { slug: "cooking-classes", title: "Cooking Classes", description: "Hands-on or demo-style classes for groups, couples, and corporate team-building.", icon: "📚", image: "/images/services/cooking-classes.svg" },
+  { slug: "private-dining", title: "Private Dining", description: "Multi-course gourmet dinners prepared tableside in your home for 2–12 guests.", icon: "🍽️", image: "/images/private-dining.jpg" },
+  { slug: "weekly-meal-prep", title: "Weekly Meal Prep", description: "Custom weekly menus prepped fresh and delivered — healthy eating made effortless.", icon: "🥗", image: "/images/weekly-meal-prep.jpg" },
+  { slug: "event-catering", title: "Event Catering", description: "Full-service catering for celebrations, corporate events, and special occasions.", icon: "🎉", image: "/images/event-catering.jpg" },
+  { slug: "personal-chef", title: "Personal Chef", description: "Ongoing chef service — daily or weekly — tailored to your lifestyle and dietary goals.", icon: "👨‍🍳", image: "/images/personal-chef.jpg" },
+  { slug: "holiday-feasts", title: "Holiday Feasts", description: "Stress-free holiday meals — we handle everything from appetizers to dessert.", icon: "🦃", image: "/images/holiday-feasts.jpg" },
+  { slug: "cooking-classes", title: "Cooking Classes", description: "Hands-on or demo-style classes for groups, couples, and corporate team-building.", icon: "📚", image: "/images/cooking-classes.jpg" },
 ];
 
 export default function ServicesPage() {
